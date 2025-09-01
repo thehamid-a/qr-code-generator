@@ -1,6 +1,12 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-
-
+body{
+    background-color: rgb(136, 241, 136);
+}
 
 
 
@@ -8,13 +14,19 @@
 
 
 .container{
+ max-width: 1440px;
+ margin: 0 15px;
 
 }
 .box{
-
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
 }
 .box-title{
-
+    font-size: 35px;
 }
 .nick-name{
 
@@ -23,11 +35,12 @@
 
 }
 .input-title{
-
+    margin-top: 20px;
+    font-size: 20px;
 }
 .input{
 
 }
 .btn{
-    
+
 }
